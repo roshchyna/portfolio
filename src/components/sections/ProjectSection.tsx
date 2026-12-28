@@ -29,13 +29,13 @@ const ProjectSection = () => {
 					target="_blank"
 				>
 					<img
-						alt="MySofinka quiz interface with multiple-choice questions, food sorting, and the Muza assistant."
+						alt="MySofinka math lesson on tens and ones with addition and fraction ordering exercises."
 						className="block h-auto w-full"
 						decoding="async"
-						height={988}
+						height={1800}
 						loading="lazy"
-						src="/images/mysofinka-preview.jpg"
-						width={1713}
+						src="/images/mysofinka-preview.png"
+						width={3456}
 					/>
 				</a>
 
@@ -47,14 +47,14 @@ const ProjectSection = () => {
 						MySofinka
 					</h3>
 					<p className="mt-4 leading-7 text-slate-400">
-						A multilingual quiz application for children with play mode, nine
-						typed question formats, a full question constructor, per-language
-						browser persistence, and optional AI-assisted question generation.
+						I built MySofinka so children can take quizzes in English,
+						Ukrainian, and Russian. Parents can write their own questions or
+						generate them with AI through OpenRouter.
 					</p>
 					<p className="mt-4 leading-7 text-slate-400">
-						The architecture keeps question rendering, editing, storage,
-						localization, and AI normalization separate so each workflow remains
-						predictable and testable.
+						I built reusable components for nine question types and wrote Vitest
+						tests for quiz interactions, question storage by language, and how
+						the app converts AI responses into quiz questions.
 					</p>
 					<ul
 						aria-label="MySofinka technologies"

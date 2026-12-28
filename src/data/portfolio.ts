@@ -12,7 +12,7 @@ export const experiences: Experience[] = [
 		dates: "2023 - 2026",
 		role: "Frontend Developer",
 		description:
-			"Built data-intensive product experiences for an identity-centric SIEM and MDR platform: 15+ production screens, reusable grids and filters, 12+ executive security widgets, and the conversation interface for Leon, an AI security assistant. Delivered a React 19 migration across 70+ files and expanded component and end-to-end coverage in GitLab CI.",
+			"Redesigned filters across 17 pages so security analysts could save, share, and restore searches. Led the React 19 migration across 70+ files and built shared components for 15+ screens. Established reusable component patterns in Storybook that four frontend engineers adopted. Added 20 component test suites and made regression checks a requirement for merging dashboard changes. Reduced the size of self-hosted fonts by 76%, from 563 KB to 134 KB, through font subsetting and WOFF2 conversion.",
 		tags: [
 			"React",
 			"TypeScript",
@@ -27,7 +27,7 @@ export const experiences: Experience[] = [
 		dates: "2022 - 2023",
 		role: "Associate Software Engineer",
 		description:
-			"Worked across React interfaces and a Node.js/TypeScript BFF for a digital insurance platform. Unified quote flows behind a public GraphQL contract, connected downstream REST services, and extended pricing and underwriting workflows for multi-tenant insurance products.",
+			"Unified three insurance quote workflows under one GraphQL API, removing duplicate services and mapping code. Extended Node.js and TypeScript pricing logic to handle taxes, discounts, and multiple currencies. Built APIs for policy documents and service requests.",
 		tags: [
 			"TypeScript",
 			"React",
@@ -43,7 +43,7 @@ export const experiences: Experience[] = [
 		dates: "2019 - 2022",
 		role: "Frontend Developer",
 		description:
-			"Progressed from internship to frontend development across European client products. Built CMS-driven catalogs, a Google Maps dealer locator, localized Next.js experiences for nine countries with Arabic RTL support, and schema-driven workflows spanning React web and React Native applications.",
+			"Built product catalogs for nine countries, including right-to-left layouts for Arabic, and added server-side rendering to 30 Next.js pages. Built a ticketing system that let property managers add service forms across web and React Native apps without a new release.",
 		tags: [
 			"React",
 			"Next.js",
@@ -64,6 +64,7 @@ export const primarySkills = [
 	"React Native",
 	"GraphQL",
 	"Node.js",
+	"REST APIs",
 	"Accessibility",
 	"Automated testing",
 ];
