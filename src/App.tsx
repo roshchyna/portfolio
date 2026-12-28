@@ -103,11 +103,11 @@ function App() {
 								</h1>
 							</a>
 							<h2 className="mt-4 text-lg font-semibold tracking-tight text-slate-100">
-								Frontend Software Engineer
+								Software Engineer
 							</h2>
 							<p className="mt-4 max-w-sm text-base leading-7 text-slate-400">
-								I build accessible, data-intensive product experiences with
-								React and TypeScript.
+								I build web applications and APIs for cybersecurity and
+								insurance teams using React, TypeScript, Node.js, and GraphQL.
 							</p>
 							<p className="mt-3 text-sm font-medium text-sky-300/90">
 								Clemmons, North Carolina
@@ -210,9 +210,8 @@ function App() {
 								Let’s build something useful.
 							</h2>
 							<p className="mt-5 max-w-xl leading-7 text-slate-400">
-								I’m interested in frontend and software engineering roles where
-								product thinking, accessibility, and robust React architecture
-								matter.
+								I’m open to software engineering roles in the U.S. I’m
+								authorized to work in the U.S. without visa sponsorship.
 							</p>
 							<a
 								className="contact-button"

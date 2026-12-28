@@ -12,19 +12,28 @@ const AboutSection = () => {
 			</h2>
 			<div className="space-y-5 text-[0.97rem] leading-7 text-slate-400">
 				<p>
-					I’m a frontend engineer with <strong className="font-semibold text-slate-200">six years of experience</strong> turning complex
-					product requirements into clear, dependable interfaces. My work spans
-					cybersecurity dashboards, insurance platforms, content-driven
-					websites, and mobile products.
+					I’m a software engineer with{" "}
+					<strong className="font-semibold text-slate-200">
+						six years of experience
+					</strong>{" "}
+					building enterprise applications in cybersecurity and insurance.
 				</p>
 				<p>
-					I’m most at home where thoughtful interaction design meets <strong className="font-semibold text-slate-200">frontend
-					architecture:</strong> reusable component systems, accessible workflows, <strong className="font-semibold text-slate-200">data
-					visualization</strong>, API integration, performance, and automated testing.
+					I’ve led framework migrations, designed reusable component systems,
+					and consolidated complex business workflows into shared APIs. My
+					strongest expertise is in{" "}
+					<strong className="font-semibold text-slate-200">
+						React and TypeScript
+					</strong>
+					, with hands-on experience developing Node.js and GraphQL services.
 				</p>
 				<p>
-					Alongside product work, I’m pursuing an M.S. in Software Engineering
-					with an <strong className="font-semibold text-slate-200 whitespace-nowrap">AI Engineering</strong> specialization at WGU, expected in 2027.
+					I’m currently pursuing an M.S. in Software Engineering with a
+					specialization in{" "}
+					<strong className="font-semibold text-slate-200">
+						AI Engineering
+					</strong>{" "}
+					at Western Governors University.
 				</p>
 			</div>
 			<ul
